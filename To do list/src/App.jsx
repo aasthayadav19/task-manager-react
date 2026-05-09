@@ -75,7 +75,7 @@ function App() {
     <>
       <Navbar />
 
-      <div className="mx-3 md:container md: mx-auto my-5 rounded-xl p-5 bg-[#cad2da] min-h-[80vh] md:w-1/2">
+      <div className="md:container md: mx-auto my-5 rounded-xl p-5 bg-[#cad2da] min-h-[80vh] md:w-1/2">
         <h1 className='font-bold text-center text-2xl'>iTask - Manage your todos at one place </h1>
         <div className='addtodo my-5 flex flex-col gap-4'>
           <h2 className='text-lg font-bold'>Add a Todo</h2>
